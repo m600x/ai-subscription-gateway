@@ -171,7 +171,7 @@ Copy the printed token into your deployment's env (`ANTHROPIC_TOKEN` / `OPENAI_T
 | `ANTHROPIC_BASE_URL` | `https://api.anthropic.com` | Claude upstream base URL |
 | `ANTHROPIC_VERSION` / `ANTHROPIC_BETA` | `2023-06-01` / `oauth-2025-04-20` | Claude headers |
 | `SPOOF_SYSTEM_PROMPT` | `You are Claude Code, …` | exact first system block; the Claude auth gate |
-| `USER_AGENT` | `claude-cli/1.0.0 (external, cli)` | Claude client UA |
+| `USER_AGENT` | `claude-cli/2.1.290 (external, cli)` | Claude client UA |
 | `ENABLE_WEB_SEARCH` | `false` | add Anthropic's server-side `web_search` tool |
 | `THINKING_DISPLAY` | `summarized` | Claude `thinking.display` (`summarized` \| `omitted`) |
 | `OPENAI_BASE_URL` | `https://chatgpt.com/backend-api/codex` | Codex upstream base URL |
